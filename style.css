@@ -1,0 +1,6 @@
+body{font-family:Arial,sans-serif;max-width:900px;margin:auto;padding:20px}
+.soal{border:1px solid #ccc;padding:10px;margin:10px 0;border-radius:8px}
+.benar{background:#d4edda}
+.salah{background:#f8d7da}
+button{padding:10px 20px;font-size:16px}
+#hasil{font-size:20px;font-weight:bold;margin-top:20px}
